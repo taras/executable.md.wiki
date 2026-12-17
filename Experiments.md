@@ -50,3 +50,9 @@ The bounded cache saved 0.96–1.85 ms in median latency on 0.9.0 and 1.19–2.0
 Any future fitting optimization needs to preserve the sequence of engine states observable by transitions and replay. Use these sequences alongside fresh-render comparisons, resize and capacity recovery when evaluating another design. The saved count baselines were retained.
 
 The upgrade also has a separate compatibility issue. After resizing a 400×100 engine down, the existing large-frame test renders on 0.9.0 and exceeds 0.13.0’s fixed 2,064,384-byte transfer capacity. That failure occurs before layout and is independent of measurement caching.
+
+## Extending an XMD agent loop with a local model
+
+**Status** — Design exploration. The first experiment is proposed.
+
+Can a fresh session apply a project's UI review rule and verify the evidence on the issue and PR? The [design exploration](https://github.com/taras/executable.md/wiki/Extending-an-XMD-agent-loop-with-a-local-model) traces one feature through a Markdown-owned loop, project bindings and nested handlers.
